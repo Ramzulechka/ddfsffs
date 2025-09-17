@@ -1,0 +1,164 @@
+body{
+    background-image: linear-gradient(to right,#1b2026, #7d8a92);
+    background-repeat: no-repeat;
+    height: 450vh;
+}
+*{
+    max-width: 1257px;
+    margin: auto;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+    list-style: none;
+}
+.navbar{
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-around;
+  font-size: 30px;
+  margin-top: 20px;
+}
+a:hover{
+    color: red;
+    box-shadow: 10px 10px 10px white;
+}
+.navbar a{
+     text-decoration: none;
+}
+.navbar ul{
+    display: flex;
+    gap: 70px;
+}
+.navbar img{
+    width: 50px;
+    border-radius: 10px;
+}
+.navbar button{
+    background-color: rgba(226, 57, 57, 0.011);
+    border-color: white;
+    color: white;
+    padding: 15px 40px;
+    font-size: 20px;
+}
+.navbar button:hover{
+    border-color: red;
+    position: relative;
+    top: 20px;
+}
+.section1 img{
+    margin-top: -60px;
+    width: 1256px;
+    position: relative;
+    z-index: 0;
+}
+.section1 h1{
+    position: relative;
+    z-index: 1;
+    top: -400px;
+    text-align: center;
+    font-size: 70px;
+}
+.section1 p{
+    position: relative;
+    z-index: 1;
+    top: -450px;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    font-weight: 800;
+}
+.tire{
+    position: relative;
+    z-index: 1;
+    top: -390px;
+    width: 300px;
+    border: 5px solid red;
+}
+.section{
+    max-width: 1200px;
+    margin: auto;
+}
+.section h1{
+    font-size: 50px;
+}
+.section p{
+    margin-left: 1px;
+    text-align: start;
+    width: 600px;
+}
+.section{
+    display: flex;
+    gap: 20px;
+}
+.hea{
+    display: none;
+}
+.mainm{
+    display: none;
+}
+@media(max-width:500px){
+    body{
+    background-image: linear-gradient(to right,#1b2026, #7d8a92);
+    background-repeat: no-repeat;
+    height: 350vh;
+    }
+    header{
+        display: none;
+    }
+    main{
+        display: none;
+    }
+    footer{
+        display: none;
+    }
+    .hea{
+        display: block;
+    }
+    .hea img{
+        width: 390px;
+    }
+    .sea1{
+        margin-top: 30px;
+        display: flex;
+    }
+    a{
+        text-decoration: none;
+    }
+    ul{
+        display: flex;
+        gap: 20px;
+    }
+    .sea3{
+        position: relative;
+        top: -140px;
+    }
+    .sea3 p{
+        text-align: center;
+    }
+    .sea3 h1{
+        text-align: center;
+    }
+    .tiree{
+        width: 140px;
+        border: 3px solid red;
+    }
+    .mainm{
+        display: block;
+    }
+    .sea{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .sea img{
+        width: 350px;
+    }
+    .sea p{
+        text-align: center;
+    }
+    .sea h1{
+        text-align: center;
+        font-size: 30px;
+    }
+}
